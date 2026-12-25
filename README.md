@@ -46,7 +46,7 @@ Optimization exercises, from linear programming to constrained problems.
 
 ## 📫 Let's Connect!
 
-- **GitHub:** [@Siertx](https://github.com/Siertx)
+- **gMail:** [azpirozasier91@gmail.com](azpirozasier91@gmail.com)
 - **Location:** Madrid, Spain
 
 Feel free to explore my repositories or reach out if you'd like to collaborate!
