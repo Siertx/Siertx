@@ -52,9 +52,7 @@ Optimization exercises, from linear programming to constrained problems.
 - **Optimization:** SciPy, PuLP
 - **Tools:** Git, CMake, CLion
 
-## 📫 Let's Connect!
+## 📫 Contact me!
 
 - **Gmail:** [azpirozasier91@gmail.com](mailto:azpirozasier91@gmail.com)
 - **Location:** Madrid, Spain
-
-Feel free to explore my repositories or reach out if you'd like to collaborate!
