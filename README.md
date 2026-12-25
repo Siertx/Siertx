@@ -1,24 +1,52 @@
-# Hola, soy Siertx 👋
+# 👋 Hi, I'm Siertx!
 
-Estudiante del **Grado en Inteligencia Artificial** en la URJC. Me interesan los algoritmos, las estructuras de datos, la optimización y el aprendizaje automático.
+I'm an **Artificial Intelligence** student at [Universidad Rey Juan Carlos (URJC)](https://www.urjc.es/) in Madrid. This is where I keep what I build while learning how to solve problems efficiently.
 
-## 🛠️ Tecnologías
+## 🤖 About Me
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+What I enjoy is what happens under the hood: choosing the right data structure, designing an algorithm and checking how well it performs. My repositories cover:
 
-## 🚀 Proyectos destacados
+- **Algorithms** – greedy, divide and conquer, backtracking, branch and bound
+- **Data Structures** – graphs, lists, queues and sets built from scratch
+- **Optimization** – linear programming and particle swarm optimization
+- **Machine Learning** – data preprocessing and feature selection
 
-| Proyecto | Qué hace | Lenguaje |
-|---|---|---|
-| [Metro de Madrid](https://github.com/Siertx/practicaMetro) | La red de metro como grafo: recorrido en anchura y búsqueda de caminos entre estaciones | C |
-| [Red de vuelos](https://github.com/Siertx/Practica-Vuelos-ED1) | Grafo dirigido de vuelos entre ciudades europeas, con consultas de conectividad, precio y duración | C |
-| [Optimización por enjambre (PSO)](https://github.com/Siertx/PSO) | Implementación de PSO para minimizar funciones de dos variables | Java |
-| [Algoritmos](https://github.com/Siertx/Algoritmos) | Voraces, divide y vencerás, vuelta atrás, ramificación y poda, y grafos | Python |
-| [Preprocesado de datos](https://github.com/Siertx/Aprendizaje-automatico) | Escalado, selección de atributos y codificación con pandas y scikit-learn | Python |
-| [Investigación operativa](https://github.com/Siertx/Metodos-operativos-estadisticos-de-gestion) | Programación lineal y optimización con PuLP y SciPy | Python |
+## 📚 Featured Projects
+
+### 🚇 [Madrid Metro](https://github.com/Siertx/practicaMetro)
+The metro network modelled as a graph with adjacency lists, built from the files of its 12 lines.
+- **Key focus:** breadth-first search and routes with the fewest stops
+
+### ✈️ [Flight Network](https://github.com/Siertx/Practica-Vuelos-ED1)
+A directed graph of flights between European cities.
+- **Key focus:** connectivity, direct flights, cheapest and fastest options
+
+### 🐝 [Particle Swarm Optimization](https://github.com/Siertx/PSO)
+A Java implementation that searches for the minimum of a two-variable function.
+- **Key focus:** bio-inspired optimization
+
+### 🧩 [Algorithms](https://github.com/Siertx/Algoritmos)
+Python solutions organised by design technique.
+- **Key focus:** picking the right strategy for each problem
+
+### 📊 [Data Preprocessing](https://github.com/Siertx/Aprendizaje-automatico)
+Scaling, filtering and encoding the Student Performance dataset.
+- **Technologies:** pandas, NumPy, scikit-learn
+
+### 📈 [Operations Research](https://github.com/Siertx/Metodos-operativos-estadisticos-de-gestion)
+Optimization exercises, from linear programming to constrained problems.
+- **Technologies:** PuLP, SciPy, Matplotlib
+
+## 💻 Tech Stack
+
+- **Languages:** C, C++, Python, Java
+- **Data & ML:** NumPy, pandas, scikit-learn
+- **Optimization:** SciPy, PuLP
+- **Tools:** Git, CMake, CLion
+
+## 📫 Let's Connect!
+
+- **GitHub:** [@Siertx](https://github.com/Siertx)
+- **Location:** Madrid, Spain
+
+Feel free to explore my repositories or reach out if you'd like to collaborate!
