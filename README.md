@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Siertx!
+# 👋 Hi, I'm Asier!
 
 I'm an **Artificial Intelligence** student at [Universidad Rey Juan Carlos (URJC)](https://www.urjc.es/) in Madrid. This is where I keep what I build while learning how to solve problems efficiently.
 
