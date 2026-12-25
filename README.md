@@ -9,9 +9,13 @@ What I enjoy is what happens under the hood: choosing the right data structure, 
 - **Algorithms** – greedy, divide and conquer, backtracking, branch and bound
 - **Data Structures** – graphs, lists, queues and sets built from scratch
 - **Optimization** – linear programming and particle swarm optimization
-- **Machine Learning** – data preprocessing and feature selection
+- **Machine Learning & Deep Learning** – autoencoders, siamese networks and data preprocessing
 
 ## 📚 Featured Projects
+
+### 🛡️ [Network Attack Detection](https://github.com/Siertx/deteccion-ataques-red)
+Deep learning models that detect attacks in network traffic, including attack types unseen in training.
+- **Technologies:** PyTorch, autoencoders (dense, variational, denoising), siamese networks
 
 ### 🚇 [Madrid Metro](https://github.com/Siertx/practicaMetro)
 The metro network modelled as a graph with adjacency lists, built from the files of its 12 lines.
@@ -40,7 +44,7 @@ Optimization exercises, from linear programming to constrained problems.
 ## 💻 Tech Stack
 
 - **Languages:** C, C++, Python, Java
-- **Data & ML:** NumPy, pandas, scikit-learn
+- **Data & ML:** PyTorch, NumPy, pandas, scikit-learn
 - **Optimization:** SciPy, PuLP
 - **Tools:** Git, CMake, CLion
 
