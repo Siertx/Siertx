@@ -54,7 +54,7 @@ Optimization exercises, from linear programming to constrained problems.
 
 ## 📫 Let's Connect!
 
-- **gMail:** [azpirozasier91@gmail.com](azpirozasier91@gmail.com)
+- **Gmail:** [azpirozasier91@gmail.com](mailto:azpirozasier91@gmail.com)
 - **Location:** Madrid, Spain
 
 Feel free to explore my repositories or reach out if you'd like to collaborate!
